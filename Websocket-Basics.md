@@ -1,4 +1,4 @@
-A websocket server which is a protocol to do communication between server and client (browser, mobile etc) . Its asynchronized so the usage is in real time systems . Below will understand what are the blocks in the socket system and how SimplySocket manages it .
+A websocket server which is a protocol to do communication between server and client (browser, mobile etc) using upgrader. Its asynchronized so the usage is in real time systems . Below will understand what are the blocks in the socket system and how SimplySocket manages it .
 
 ### Client
 
