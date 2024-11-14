@@ -1,4 +1,4 @@
-This is the example from wordsbattle codebase which runs [miniwordgames.com](http://miniwordgames.com)
+This is the example from [wordsbattle](https://github.com/DhruvikDonga/wordsbattle) codebase which runs [miniwordgames.com](http://miniwordgames.com)
 
 ### NewMeshServer
 Setup the server where it will have all clients and rooms information , roomdata is your information through which a room global will be created and holds the information which you can access interface .
