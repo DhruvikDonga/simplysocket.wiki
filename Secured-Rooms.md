@@ -112,7 +112,7 @@ client side :-
 You need to add header Role which takes comma seperated strings and later you can use it for room security . This is what ``server.GetAuthMetadata`` will return list of strings.
 
 ```
-app.Handle("GET", "/ws", func(ctx context.Context, w http.ResponseWriter, r *http.Request, params map[string]string) error {
+app.Handle("GET", "/etl-data", func(ctx context.Context, w http.ResponseWriter, r *http.Request, params map[string]string) error {
 		key := r.URL.Query().Get("token")
 		if strings.Compare(key, apiKey) != 0 {
 			log.Println("is not authenticated", apiKey, key)
