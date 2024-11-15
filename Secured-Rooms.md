@@ -1,5 +1,13 @@
 There will be rooms which you wish to be protected or where only authorized users are welcomed this section will give you example how to do it. 
 
+### Logic 
+
+Mesh Global room is where clients default join . Its also the place from where client will join a particular room either directly as implemented below or indirectly from UI like wordsbattle . 
+
+Client via websocket can check if the token is correct or whatever roles you need a client has to have to join a room successfully . You can push the client roles directly into header as given in the 2nd code snippet ``app.Handle`` . 
+
+The below function will help you to get ClientAuthMetadata later on . Either through events of mesh-global room for direct room join below sample or triggered message in mesh-global to join a particular room like [here](https://github.com/DhruvikDonga/wordsbattle/blob/main/internal/modules/game/handle.go#L69) you can get the client who want to join what is the authmetadata and verify if it can join . 
+
 
 ### server.GetClientAuthMetadata(clienslug string)
 ```
